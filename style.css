@@ -1,0 +1,119 @@
+
+/* BASIC RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf7f2;
+    color: #302823;
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+header {
+    padding: 25px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #302823;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul a {
+    color: #302823;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    min-height: 75vh;
+    padding: 120px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.eyebrow {
+    color: #a16d78;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 76px);
+    line-height: 1.15;
+    max-width: 850px;
+    margin-bottom: 25px;
+}
+
+.intro {
+    max-width: 550px;
+    color: #71665e;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #a16d78;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 4px;
+    width: fit-content;
+}
+
+/* CONTENT SECTIONS */
+section:not(.hero) {
+    padding: 90px 12%;
+}
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+footer {
+    padding: 30px 12%;
+    text-align: center;
+    color: #71665e;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    nav ul {
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 80px 8%;
+    }
+
+    section:not(.hero) {
+        padding: 65px 8%;
+    }
+}
